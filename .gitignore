@@ -41,3 +41,61 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Firebase private credentials
+serviceAccountKey.json
+*firebase-adminsdk*.json
+credentials.json
+
+# Python backend
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Private datasets
+private_data/
+
+# Trained AI model files
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Large datasets
+*.csv
+*.parquet
+*.npy
+*.npz
+*.xlsx
+*.xls
+
+# Model checkpoints
+checkpoints/
+
+# Large AI datasets and ZIP files
+*.zip
+*.csv
+*.xlsx
+*.xls
+*.pkl
+*.joblib

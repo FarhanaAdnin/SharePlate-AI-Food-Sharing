@@ -1,0 +1,7 @@
+{
+  "name": "SharePlate",
+  "description": "A community food sharing application built with React Native and Expo Router, featuring authentication, food browsing, chat, and profile management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
